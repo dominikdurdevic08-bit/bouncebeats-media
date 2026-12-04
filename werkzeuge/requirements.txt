@@ -1,0 +1,3 @@
+numpy>=1.26
+Pillow>=10.0
+# Ausserdem noetig (kein Python-Paket): ffmpeg mit libx264 und aac, z. B. "apt install ffmpeg" / "brew install ffmpeg"

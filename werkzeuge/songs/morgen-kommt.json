@@ -1,0 +1,57 @@
+{
+ "slug": "morgen-kommt",
+ "song": "Morgen kommt der Weihnachtsmann",
+ "hook": "You've heard this 1000 times",
+ "sub": "But can you name it?",
+ "melody": "C5 C5 G5 G5 A5 A5 G5 F5 F5 E5 E5 D5 D5 C5 G5 G5 F5 F5 E5 E5 D5 G5 G5 F5 F5 E5 E5 D5 C5 C5 G5 G5 A5 A5 G5 F5 F5 E5 E5 D5 D5 C5",
+ "wave": "bell",
+ "seed": 147,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   255,
+   90,
+   160
+  ],
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   255,
+   60,
+   90
+  ],
+  [
+   255,
+   180,
+   210
+  ]
+ ],
+ "ball": [
+  255,
+  255,
+  255
+ ],
+ "bg_top": [
+  30,
+  8,
+  24
+ ],
+ "bg_bot": [
+  60,
+  20,
+  50
+ ],
+ "snow": true,
+ "youtube": {
+  "geplant_berlin": "2026-12-05 12:00",
+  "titel": "You've heard this 1000 times 🍬",
+  "beschreibung": "You've heard this song 1000 times… but can you name it from bounces alone? 🍬 Drop it in the comments 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #music #nostalgia #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/morgen-kommt.mp4"
+ }
+}

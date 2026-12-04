@@ -1,0 +1,62 @@
+{
+ "slug": "deck-the-halls",
+ "song": "Deck the Halls",
+ "hook": "Bet you can't name this one",
+ "sub": "Every bounce = 1 note",
+ "melody": "G5 F5 E5 D5 C5 D5 E5 C5 D5 E5 F5 D5 E5 D5 C5 B4 C5 G5 F5 E5 D5 C5 D5 E5 C5 D5 E5 F5 D5 E5 D5 C5 B4 C5 D5 E5 F5 D5 E5 F5 G5 D5 E5 F#5 G5 A5 B5 C6 B5 A5 G5",
+ "wave": "bell",
+ "seed": 48,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   255,
+   70,
+   90
+  ],
+  [
+   60,
+   220,
+   130
+  ],
+  [
+   255,
+   210,
+   80
+  ],
+  [
+   90,
+   180,
+   255
+  ],
+  [
+   255,
+   255,
+   255
+  ]
+ ],
+ "ball": [
+  255,
+  255,
+  255
+ ],
+ "bg_top": [
+  10,
+  14,
+  40
+ ],
+ "bg_bot": [
+  30,
+  24,
+  70
+ ],
+ "snow": true,
+ "youtube": {
+  "geplant_berlin": "2026-12-07 12:00",
+  "titel": "Bet you can't name this one 😏",
+  "beschreibung": "Bet you can't name this one before the ball escapes 😏 Prove me wrong in the comments 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #christmas #music #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/deck-the-halls.mp4"
+ }
+}

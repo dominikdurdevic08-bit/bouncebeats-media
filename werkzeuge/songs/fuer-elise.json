@@ -1,0 +1,57 @@
+{
+ "slug": "fuer-elise",
+ "song": "Für Elise",
+ "hook": "Name this in 3 seconds",
+ "sub": "Every bounce = 1 note",
+ "melody": "E5 D#5 E5 D#5 E5 B4 D5 C5 A4 C4 E4 A4 B4 E4 G#4 B4 C5 E4 E5 D#5 E5 D#5 E5 B4 D5 C5 A4 C4 E4 A4 B4 E4 C5 B4 A4",
+ "wave": "piano",
+ "seed": 12,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   0,
+   255,
+   200
+  ],
+  [
+   255,
+   0,
+   170
+  ],
+  [
+   255,
+   240,
+   0
+  ],
+  [
+   120,
+   90,
+   255
+  ]
+ ],
+ "ball": [
+  255,
+  255,
+  255
+ ],
+ "bg_top": [
+  6,
+  6,
+  16
+ ],
+ "bg_bot": [
+  20,
+  10,
+  40
+ ],
+ "snow": true,
+ "youtube": {
+  "geplant_berlin": "2026-12-05 17:00",
+  "titel": "Name this in 3 seconds 🎹",
+  "beschreibung": "3 seconds. That's all you need to name this famous piano piece… if you're good 🎹 Comment your time 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #piano #classicalmusic #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/fuer-elise.mp4"
+ }
+}

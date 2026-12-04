@@ -1,0 +1,62 @@
+{
+ "slug": "jingle-bells",
+ "song": "Jingle Bells",
+ "hook": "99% can't name this song",
+ "sub": "Every bounce = 1 note",
+ "melody": "E5 E5 E5 E5 E5 E5 E5 G5 C5 D5 E5 F5 F5 F5 F5 F5 E5 E5 E5 E5 D5 D5 E5 D5 G5 E5 E5 E5 E5 E5 E5 E5 G5 C5 D5 E5 F5 F5 F5 F5 F5 E5 E5 E5 G5 G5 F5 D5 C5",
+ "wave": "bell",
+ "seed": 190,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   255,
+   70,
+   90
+  ],
+  [
+   60,
+   220,
+   130
+  ],
+  [
+   255,
+   210,
+   80
+  ],
+  [
+   90,
+   180,
+   255
+  ],
+  [
+   255,
+   255,
+   255
+  ]
+ ],
+ "ball": [
+  255,
+  255,
+  255
+ ],
+ "bg_top": [
+  10,
+  14,
+  40
+ ],
+ "bg_bot": [
+  30,
+  24,
+  70
+ ],
+ "snow": true,
+ "youtube": {
+  "geplant_berlin": "2026-12-03 17:00",
+  "titel": "99% can't name this song 🎵",
+  "beschreibung": "Every bounce plays one note. Most people can't name this song before the ball escapes… can you? 🎵 Comment your answer 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #christmas #music #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/jingle-bells.mp4"
+ }
+}

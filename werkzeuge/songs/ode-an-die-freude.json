@@ -1,0 +1,57 @@
+{
+ "slug": "ode-an-die-freude",
+ "song": "Ode an die Freude",
+ "hook": "Only music geniuses get this",
+ "sub": "Every bounce = 1 note",
+ "melody": "E5 E5 F5 G5 G5 F5 E5 D5 C5 C5 D5 E5 E5 D5 D5 E5 E5 F5 G5 G5 F5 E5 D5 C5 C5 D5 E5 D5 C5 C5 D5 D5 E5 C5 D5 E5 F5 E5 C5 D5 E5 F5 E5 D5 C5 D5 G4",
+ "wave": "piano",
+ "seed": 24,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   255,
+   200,
+   60
+  ],
+  [
+   255,
+   140,
+   40
+  ],
+  [
+   255,
+   240,
+   170
+  ],
+  [
+   220,
+   90,
+   40
+  ]
+ ],
+ "ball": [
+  255,
+  240,
+  200
+ ],
+ "bg_top": [
+  20,
+  12,
+  8
+ ],
+ "bg_bot": [
+  50,
+  30,
+  20
+ ],
+ "snow": true,
+ "youtube": {
+  "geplant_berlin": "2026-12-04 17:00",
+  "titel": "Only music geniuses get this 🧠",
+  "beschreibung": "A famous classic played only by bounces. Only real music geniuses get this one 🧠 What's the song? 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #classicalmusic #music #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/ode-an-die-freude.mp4"
+ }
+}

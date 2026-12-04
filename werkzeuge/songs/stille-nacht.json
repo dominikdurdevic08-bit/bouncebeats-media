@@ -1,0 +1,57 @@
+{
+ "slug": "stille-nacht",
+ "song": "Stille Nacht",
+ "hook": "Name it before the last ring",
+ "sub": "Every bounce = 1 note",
+ "melody": "G4 A4 G4 E4 G4 A4 G4 E4 D5 D5 B4 C5 C5 G4 A4 A4 C5 B4 A4 G4 A4 G4 E4 A4 A4 C5 B4 A4 G4 A4 G4 E4 D5 D5 F5 D5 B4 C5 E5 C5 G4 E4 G4 F4 D4 C4",
+ "wave": "bell",
+ "seed": 88,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   120,
+   220,
+   255
+  ],
+  [
+   180,
+   140,
+   255
+  ],
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   80,
+   160,
+   255
+  ]
+ ],
+ "ball": [
+  255,
+  255,
+  255
+ ],
+ "bg_top": [
+  8,
+  16,
+  40
+ ],
+ "bg_bot": [
+  20,
+  40,
+  80
+ ],
+ "snow": true,
+ "youtube": {
+  "geplant_berlin": "2026-12-04 12:00",
+  "titel": "Name it before the last ring breaks ❄️",
+  "beschreibung": "11 rings. 1 ball. Every bounce = 1 note. Name the song before the last ring breaks ❄️ Comment below 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #christmas #music #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/stille-nacht.mp4"
+ }
+}

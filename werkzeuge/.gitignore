@@ -1,0 +1,4 @@
+ausgabe/
+__pycache__/
+*.v.mp4
+*.wav

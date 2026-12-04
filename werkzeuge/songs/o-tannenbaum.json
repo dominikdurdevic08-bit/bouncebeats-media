@@ -1,0 +1,57 @@
+{
+ "slug": "o-tannenbaum",
+ "song": "O Tannenbaum",
+ "hook": "Guess this Christmas song",
+ "sub": "Every bounce = 1 note",
+ "melody": "G4 C5 C5 C5 D5 E5 E5 E5 E5 D5 E5 F5 B4 D5 C5 G4 C5 C5 C5 D5 E5 E5 E5 E5 D5 E5 F5 B4 D5 C5 G5 G5 E5 A5 G5 G5 F5 F5 F5 D5 G5 F5 F5 E5 E5",
+ "wave": "bell",
+ "seed": 34,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   60,
+   200,
+   110
+  ],
+  [
+   200,
+   40,
+   60
+  ],
+  [
+   240,
+   220,
+   150
+  ],
+  [
+   30,
+   150,
+   90
+  ]
+ ],
+ "ball": [
+  255,
+  255,
+  255
+ ],
+ "bg_top": [
+  6,
+  20,
+  14
+ ],
+ "bg_bot": [
+  16,
+  40,
+  30
+ ],
+ "snow": true,
+ "youtube": {
+  "geplant_berlin": "2026-12-06 12:00",
+  "titel": "Guess this Christmas song 🎄",
+  "beschreibung": "Every bounce = 1 note. Can you guess this Christmas classic before the ball breaks free? 🎄 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #christmas #christmasmusic #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/o-tannenbaum.mp4"
+ }
+}

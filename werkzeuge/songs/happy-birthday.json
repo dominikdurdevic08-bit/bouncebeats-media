@@ -1,0 +1,57 @@
+{
+ "slug": "happy-birthday",
+ "song": "Happy Birthday",
+ "hook": "Everyone knows this song...",
+ "sub": "...do you?",
+ "melody": "G4 G4 A4 G4 C5 B4 G4 G4 A4 G4 D5 C5 G4 G4 G5 E5 C5 B4 A4 F5 F5 E5 C5 D5 C5",
+ "wave": "pluck",
+ "seed": 176,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   120,
+   255,
+   200
+  ],
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   90,
+   200,
+   255
+  ],
+  [
+   200,
+   255,
+   120
+  ]
+ ],
+ "ball": [
+  255,
+  255,
+  255
+ ],
+ "bg_top": [
+  6,
+  24,
+  28
+ ],
+ "bg_bot": [
+  14,
+  50,
+  60
+ ],
+ "snow": true,
+ "youtube": {
+  "geplant_berlin": "2026-12-08 12:00",
+  "titel": "Everyone knows this song… do you? 🎂",
+  "beschreibung": "Literally everyone on earth knows this song… but can you name it from bounces? 🎂 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #music #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/happy-birthday.mp4"
+ }
+}
