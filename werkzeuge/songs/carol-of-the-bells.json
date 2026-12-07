@@ -1,0 +1,57 @@
+{
+ "slug": "carol-of-the-bells",
+ "song": "Carol of the Bells",
+ "hook": "This song gives everyone chills",
+ "sub": "Every bounce = 1 note",
+ "melody": "Bb4 A4 Bb4 G4 Bb4 A4 Bb4 G4 Bb4 A4 Bb4 G4 Bb4 A4 Bb4 G4 D5 C5 D5 Bb4 D5 C5 D5 Bb4 D5 C5 D5 Bb4 D5 C5 D5 Bb4 Bb4 A4 Bb4 G4 Bb4 A4 Bb4 G4",
+ "wave": "bell",
+ "seed": 146,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   120,
+   200,
+   255
+  ],
+  [
+   200,
+   230,
+   255
+  ],
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   90,
+   150,
+   230
+  ]
+ ],
+ "ball": [
+  230,
+  245,
+  255
+ ],
+ "bg_top": [
+  6,
+  10,
+  30
+ ],
+ "bg_bot": [
+  20,
+  40,
+  80
+ ],
+ "snow": true,
+ "youtube": {
+  "geplant_berlin": "",
+  "titel": "This song gives everyone chills 🎄",
+  "beschreibung": "The most iconic Christmas melody, played only by bounces 🔔 Name it before the ball escapes! 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #christmas #music #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/carol-of-the-bells.mp4"
+ }
+}

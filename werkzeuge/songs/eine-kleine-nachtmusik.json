@@ -1,0 +1,57 @@
+{
+ "slug": "eine-kleine-nachtmusik",
+ "song": "Eine kleine Nachtmusik (Mozart)",
+ "hook": "You know it… but can you name it?",
+ "sub": "Every bounce = 1 note",
+ "melody": "G5 D5 G5 D5 G5 D5 G5 B5 D6 C6 A5 C6 A5 C6 A5 F#5 A5 D5 G5 G5 B5 A5 G5 G5 F#5 F#5 A5 C6 F#5 A5 G5 G5 B5 A5 G5 G5 F#5 F#5 A5 C6 F#5 A5 G5",
+ "wave": "pluck",
+ "seed": 28,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   90,
+   230,
+   200
+  ],
+  [
+   60,
+   160,
+   255
+  ],
+  [
+   255,
+   200,
+   90
+  ],
+  [
+   230,
+   255,
+   240
+  ]
+ ],
+ "ball": [
+  240,
+  255,
+  250
+ ],
+ "bg_top": [
+  4,
+  16,
+  18
+ ],
+ "bg_bot": [
+  12,
+  44,
+  50
+ ],
+ "snow": false,
+ "youtube": {
+  "geplant_berlin": "",
+  "titel": "You know it… but can you name it? 🎻",
+  "beschreibung": "You've heard this a thousand times. But can you name it from bounces alone? 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #classicalmusic #music #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/eine-kleine-nachtmusik.mp4"
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "slug": "joy-to-the-world",
+ "song": "Joy to the World",
+ "hook": "90% get this one wrong",
+ "sub": "Every bounce = 1 note",
+ "melody": "D5 C#5 B4 A4 G4 F#4 E4 D4 A4 B4 B4 C#5 C#5 D5 D5 D5 C#5 B4 A4 A4 G4 F#4 D5 D5 C#5 B4 A4 A4 G4 F#4 F#4 F#4 F#4 F#4 F#4 G4 A4 G4 F#4 E4 E4 E4 F#4 G4 F#4 E4 D4 D5 B4 A4 G4 F#4 G4 F#4 E4 D4",
+ "wave": "bell",
+ "seed": 25,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   230,
+   60,
+   70
+  ],
+  [
+   60,
+   180,
+   90
+  ],
+  [
+   255,
+   215,
+   90
+  ],
+  [
+   255,
+   255,
+   255
+  ]
+ ],
+ "ball": [
+  255,
+  240,
+  200
+ ],
+ "bg_top": [
+  20,
+  6,
+  8
+ ],
+ "bg_bot": [
+  60,
+  15,
+  20
+ ],
+ "snow": true,
+ "youtube": {
+  "geplant_berlin": "",
+  "titel": "90% get this Christmas song wrong 🎄",
+  "beschreibung": "A Christmas classic played only by bounces. Most people guess wrong… do you know it? 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #christmas #music #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/joy-to-the-world.mp4"
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "slug": "turkish-march",
+ "song": "Rondo alla Turca (Mozart)",
+ "hook": "Only pianists know this one",
+ "sub": "Every bounce = 1 note",
+ "melody": "B4 A4 G#4 A4 C5 D5 C5 B4 C5 E5 F5 E5 D#5 E5 B5 A5 G#5 A5 B5 A5 G#5 A5 C6 A5 C6 B5 A5 G5 A5 B5 A5 G5 A5 B5 A5 G5 F#5 E5",
+ "wave": "piano",
+ "seed": 192,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   180,
+   90,
+   255
+  ],
+  [
+   255,
+   90,
+   200
+  ],
+  [
+   120,
+   200,
+   255
+  ],
+  [
+   255,
+   230,
+   120
+  ]
+ ],
+ "ball": [
+  255,
+  230,
+  255
+ ],
+ "bg_top": [
+  14,
+  6,
+  24
+ ],
+ "bg_bot": [
+  40,
+  16,
+  60
+ ],
+ "snow": false,
+ "youtube": {
+  "geplant_berlin": "",
+  "titel": "Only pianists know this one 🎹",
+  "beschreibung": "A legendary classical piece, played only by bounces. Real pianists get it in 2 seconds 🎹 What's the song? 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #classicalmusic #music #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/turkish-march.mp4"
+ }
+}
