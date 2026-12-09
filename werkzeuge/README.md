@@ -100,6 +100,10 @@ Optional (sonst Standardwert): `counter` („Rings left: {}“), `escaped` („E
 | `deck-the-halls` | Deck the Halls | Bet you can't name this one | bell | 48 | 51 | 07.12. 12:00 |
 | `bergkoenig` | In der Halle des Bergkönigs | Only 1% know this classic | pluck | 32 | 54 | 07.12. 17:00 |
 | `happy-birthday` | Happy Birthday | Everyone knows this song... | pluck | 176 | 25 | 08.12. 12:00 |
+| `hark-the-herald` | Hark! The Herald Angels Sing (Mendelssohn, 1840) | Name it before ring 5 | bell | 130 | 63 | 10.12. 17:00 |
+| `canon-in-d` | Canon in D (Pachelbel) | You heard this at a wedding | piano | 3 | 48 | 11.12. 12:00 |
+| `god-rest-ye` | God Rest Ye Merry Gentlemen (traditional) | Guess it in 3 seconds | pluck | 23 | 64 | 11.12. 17:00 |
+| `can-can` | Can-Can / Infernal Galop (Offenbach, 1858) | Name it before it ends | bell | 13 | 49 | 12.12. 12:00 |
 
 Alle Lieder sind gemeinfrei. Die Noten wurden von Hand eingegeben und nicht gegen Notenblätter geprüft; bei *Bergkönig* und dem zweiten Teil von *O Tannenbaum* können einzelne Töne abweichen.
 

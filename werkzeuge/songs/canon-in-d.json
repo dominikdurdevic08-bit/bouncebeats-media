@@ -1,0 +1,57 @@
+{
+ "slug": "canon-in-d",
+ "song": "Canon in D (Pachelbel)",
+ "hook": "You heard this at a wedding",
+ "sub": "Every bounce = 1 note",
+ "melody": "F#5 E5 D5 C#5 B4 A4 B4 C#5 D5 C#5 B4 A4 G4 F#4 G4 E4 D4 F#4 A4 G4 F#4 D4 F#4 E4 D4 B3 D4 A4 G4 B4 A4 G4 F#4 D4 E4 C#5 D5 F#5 A5 A4 B4 G4 A4 F#4 D4 D5 D5 C#5",
+ "wave": "piano",
+ "seed": 3,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   255,
+   180,
+   200
+  ],
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   200,
+   170,
+   255
+  ],
+  [
+   255,
+   215,
+   150
+  ]
+ ],
+ "ball": [
+  255,
+  240,
+  200
+ ],
+ "bg_top": [
+  24,
+  10,
+  24
+ ],
+ "bg_bot": [
+  60,
+  25,
+  55
+ ],
+ "snow": false,
+ "youtube": {
+  "geplant_berlin": "2026-12-11 12:00",
+  "titel": "You've heard this at every wedding 💍 Name it!",
+  "beschreibung": "Everybody knows this classic from weddings… but can you name it from bounces alone? 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #classicalmusic #music #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/canon-in-d.mp4"
+ }
+}

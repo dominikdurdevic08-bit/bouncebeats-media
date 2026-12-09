@@ -1,0 +1,57 @@
+{
+ "slug": "hark-the-herald",
+ "song": "Hark! The Herald Angels Sing (Mendelssohn, 1840)",
+ "hook": "Name it before ring 5",
+ "sub": "Every bounce = 1 note",
+ "melody": "D4 G4 G4 F#4 G4 B4 B4 A4 D5 D5 D5 C5 B4 A4 B4 D4 G4 G4 F#4 G4 B4 B4 A4 D5 A4 A4 F#4 F#4 E4 D4 D5 D5 D5 G4 C5 B4 B4 A4 D5 D5 D5 G4 C5 B4 B4 A4 E5 E5 E5 D5 C5 B4 C5 A4 B4 C5 D5 G4 G4 A4 B4 A4 G4",
+ "wave": "bell",
+ "seed": 130,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   255,
+   215,
+   90
+  ],
+  [
+   230,
+   60,
+   70
+  ],
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   120,
+   170,
+   255
+  ]
+ ],
+ "ball": [
+  255,
+  240,
+  200
+ ],
+ "bg_top": [
+  6,
+  10,
+  30
+ ],
+ "bg_bot": [
+  20,
+  30,
+  70
+ ],
+ "snow": true,
+ "youtube": {
+  "geplant_berlin": "2026-12-10 17:00",
+  "titel": "Only real carol fans get this in 5 seconds 🎄",
+  "beschreibung": "A Christmas carol everyone sings, played only by bounces. Can you name it before ring 5? 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #christmas #music #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/hark-the-herald.mp4"
+ }
+}

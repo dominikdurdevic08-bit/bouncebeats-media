@@ -1,0 +1,57 @@
+{
+ "slug": "can-can",
+ "song": "Can-Can / Infernal Galop (Offenbach, 1858)",
+ "hook": "Name it before it ends",
+ "sub": "Every bounce = 1 note",
+ "melody": "C5 C5 D5 F5 E5 D5 G5 G5 G5 A5 E5 F5 D5 D5 D5 F5 E5 D5 C5 C6 B5 A5 G5 F5 E5 D5 C5 C5 D5 F5 E5 D5 G5 G5 G5 A5 E5 F5 D5 D5 D5 F5 E5 D5 C5 G5 D5 E5 C5",
+ "wave": "bell",
+ "seed": 13,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   255,
+   90,
+   90
+  ],
+  [
+   255,
+   215,
+   90
+  ],
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   90,
+   200,
+   255
+  ]
+ ],
+ "ball": [
+  255,
+  240,
+  200
+ ],
+ "bg_top": [
+  30,
+  6,
+  12
+ ],
+ "bg_bot": [
+  80,
+  15,
+  40
+ ],
+ "snow": false,
+ "youtube": {
+  "geplant_berlin": "2026-12-12 12:00",
+  "titel": "This song is 160 years old. Can you name it? 💃",
+  "beschreibung": "The most energetic classic ever, played only by bounces. Name it before the last ring! 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #classicalmusic #music #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/can-can.mp4"
+ }
+}

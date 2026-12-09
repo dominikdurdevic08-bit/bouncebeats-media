@@ -1,0 +1,57 @@
+{
+ "slug": "god-rest-ye",
+ "song": "God Rest Ye Merry Gentlemen (traditional)",
+ "hook": "Guess it in 3 seconds",
+ "sub": "Every bounce = 1 note",
+ "melody": "E4 E4 B4 B4 A4 G4 F#4 E4 D4 E4 F#4 G4 A4 B4 E4 E4 B4 B4 A4 G4 F#4 E4 D4 E4 F#4 G4 A4 B4 B4 C5 A4 B4 C5 D5 E5 B4 A4 G4 E4 F#4 G4 A4 G4 A4 B4 C5 B4 A4 G4 F#4 E4 G4 F#4 E4 D4 G4 A4 B4 C5 B4 A4 G4 F#4 E4",
+ "wave": "pluck",
+ "seed": 23,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   60,
+   180,
+   90
+  ],
+  [
+   230,
+   60,
+   70
+  ],
+  [
+   255,
+   215,
+   90
+  ],
+  [
+   255,
+   255,
+   255
+  ]
+ ],
+ "ball": [
+  255,
+  240,
+  200
+ ],
+ "bg_top": [
+  4,
+  18,
+  10
+ ],
+ "bg_bot": [
+  10,
+  50,
+  28
+ ],
+ "snow": true,
+ "youtube": {
+  "geplant_berlin": "2026-12-11 17:00",
+  "titel": "Can you name this Christmas song in 3 seconds? 🎄",
+  "beschreibung": "An old Christmas carol, played only by bouncing balls. Your 3 seconds start now… comment the song! 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #christmas #music #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/god-rest-ye.mp4"
+ }
+}
