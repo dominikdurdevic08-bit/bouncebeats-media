@@ -1,0 +1,57 @@
+{
+ "slug": "flight-of-the-bumblebee",
+ "song": "Flight of the Bumblebee (Rimsky-Korsakov, 1900)",
+ "hook": "Can you guess this at bounce-speed?",
+ "sub": "It's faster than it looks",
+ "melody": "A5 G5 F5 E5 D5 C5 B4 A4 B4 C5 D5 E5 F5 G5 A5 G5 F5 E5 D5 C5 B4 A4 B4 C5 D5 E5 F5 G5 A5 G5 F5 E5 D5 C5 B4 A4",
+ "wave": "bell",
+ "seed": 149,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   255,
+   205,
+   40
+  ],
+  [
+   20,
+   18,
+   15
+  ],
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   255,
+   140,
+   20
+  ]
+ ],
+ "ball": [
+  40,
+  35,
+  25
+ ],
+ "bg_top": [
+  12,
+  10,
+  6
+ ],
+ "bg_bot": [
+  40,
+  32,
+  10
+ ],
+ "snow": false,
+ "youtube": {
+  "geplant_berlin": "2026-12-13 20:00",
+  "titel": "This classical piece is famous for being IMPOSSIBLE to play fast 🐝",
+  "beschreibung": "One of the fastest pieces in classical music, played only by bounces. Name it before it escapes! 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #classicalmusic #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/flight-of-the-bumblebee.mp4"
+ }
+}

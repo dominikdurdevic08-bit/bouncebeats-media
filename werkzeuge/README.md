@@ -98,6 +98,9 @@ Optional (sonst Standardwert): `counter` („Rings left: {}“), `escaped` („E
 | `o-tannenbaum` | O Tannenbaum | Guess this Christmas song | bell | 34 | 45 | 06.12. 12:00 |
 | `we-wish-you` | We Wish You a Merry Christmas | Comment the song if you get it | pluck | 96 | 30 | 06.12. 17:00 |
 | `deck-the-halls` | Deck the Halls | Bet you can't name this one | bell | 48 | 51 | 07.12. 12:00 |
+| `beethoven-5th` | Symphony No. 5 "Fate" motif (Beethoven) | Everyone knows these 4 notes. Do you? | piano | 47 | 24 | 12.12. 20:00 |
+| `greensleeves` | Greensleeves (English traditional) | A 500-year-old love song, in bounces | pluck | 22 | 24 | 13.12. 12:00 |
+| `flight-of-the-bumblebee` | Flight of the Bumblebee (Rimsky-Korsakov) | Can you guess this at bounce-speed? | bell | 149 | 36 | 13.12. 20:00 |
 | `bergkoenig` | In der Halle des Bergkönigs | Only 1% know this classic | pluck | 32 | 54 | 07.12. 17:00 |
 | `happy-birthday` | Happy Birthday | Everyone knows this song... | pluck | 176 | 25 | 08.12. 12:00 |
 | `hark-the-herald` | Hark! The Herald Angels Sing (Mendelssohn, 1840) | Name it before ring 5 | bell | 130 | 63 | 10.12. 17:00 |

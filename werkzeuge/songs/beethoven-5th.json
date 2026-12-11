@@ -1,0 +1,57 @@
+{
+ "slug": "beethoven-5th",
+ "song": "Symphony No. 5, \"Fate\" motif (Beethoven, 1808)",
+ "hook": "The most famous 4 notes ever written",
+ "sub": "Every bounce = 1 note",
+ "melody": "G4 G4 G4 D#4 F4 F4 F4 D4 G4 G4 G4 D#4 F4 F4 F4 D4 G4 G4 G4 D#4 F4 F4 F4 D4",
+ "wave": "piano",
+ "seed": 47,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   180,
+   20,
+   30
+  ],
+  [
+   230,
+   190,
+   90
+  ],
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   40,
+   10,
+   15
+  ]
+ ],
+ "ball": [
+  255,
+  230,
+  190
+ ],
+ "bg_top": [
+  15,
+  4,
+  6
+ ],
+ "bg_bot": [
+  50,
+  8,
+  12
+ ],
+ "snow": false,
+ "youtube": {
+  "geplant_berlin": "2026-12-12 20:00",
+  "titel": "Everyone knows these 4 notes. Do you? 😳",
+  "beschreibung": "The most famous opening in classical music, played only by bounces. 4 notes, repeated forever. Name it before the ring breaks! 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #classicalmusic #beethoven #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/beethoven-5th.mp4"
+ }
+}

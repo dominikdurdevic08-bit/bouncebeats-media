@@ -1,0 +1,57 @@
+{
+ "slug": "greensleeves",
+ "song": "Greensleeves (English traditional, 16th century)",
+ "hook": "A 500-year-old love song, in bounces",
+ "sub": "Can you name it?",
+ "melody": "A4 C5 D5 E5 F5 E5 D5 C5 A4 B4 C5 A4 A4 C5 D5 E5 F5 E5 D5 C5 B4 C5 D5 A4",
+ "wave": "pluck",
+ "seed": 22,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   60,
+   150,
+   70
+  ],
+  [
+   210,
+   180,
+   90
+  ],
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   25,
+   60,
+   35
+  ]
+ ],
+ "ball": [
+  235,
+  225,
+  190
+ ],
+ "bg_top": [
+  8,
+  18,
+  10
+ ],
+ "bg_bot": [
+  20,
+  45,
+  22
+ ],
+ "snow": false,
+ "youtube": {
+  "geplant_berlin": "2026-12-13 12:00",
+  "titel": "This 500-year-old melody is still famous today 🍃",
+  "beschreibung": "A centuries-old English folk tune, played only by bounces. Comment the song if you get it! 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #classicalmusic #folk #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/greensleeves.mp4"
+ }
+}
