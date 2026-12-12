@@ -1,0 +1,57 @@
+{
+ "slug": "when-the-saints",
+ "song": "When the Saints Go Marching In (American traditional)",
+ "hook": "Only music geniuses get this one",
+ "sub": "Name it in 5 bounces!",
+ "melody": "C4 E4 F4 G4 C4 E4 F4 G4 C4 E4 F4 G4 E4 C4 E4 D4 E4 E4 D4 C4 C4 E4 G4 G4 F4 E4 F4 G4 E4 C4 D4 C4 C4 E4 F4 G4 C4 E4 F4 G4 C4 E4 F4 G4 E4 C4 E4 D4 E4 E4 D4 C4 C4 E4 G4 G4 F4 E4 F4 G4 E4 C4 D4 C4",
+ "wave": "pluck",
+ "seed": 119,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   255,
+   180,
+   40
+  ],
+  [
+   40,
+   90,
+   200
+  ],
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   220,
+   60,
+   40
+  ]
+ ],
+ "ball": [
+  255,
+  220,
+  120
+ ],
+ "bg_top": [
+  30,
+  18,
+  6
+ ],
+ "bg_bot": [
+  70,
+  40,
+  10
+ ],
+ "snow": false,
+ "youtube": {
+  "geplant_berlin": "2026-12-15 17:00",
+  "titel": "Only music geniuses name this in 5 bounces 🎺",
+  "beschreibung": "A legendary marching tune, played only by bounces. Only music geniuses get it before the last ring! 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #jazz #music #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/when-the-saints.mp4"
+ }
+}

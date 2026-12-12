@@ -1,0 +1,57 @@
+{
+ "slug": "oh-susanna",
+ "song": "Oh! Susanna (Stephen Foster, 1848)",
+ "hook": "Your grandparents know this by heart",
+ "sub": "Do you?",
+ "melody": "C4 D4 E4 G4 G4 A4 G4 E4 C4 D4 E4 E4 D4 C4 D4 C4 D4 E4 G4 G4 A4 G4 E4 C4 D4 E4 E4 D4 D4 C4 F4 F4 A4 A4 A4 G4 G4 E4 C4 D4 C4 D4 E4 G4 G4 A4 G4 E4 C4 D4 E4 E4 D4 D4 C4",
+ "wave": "pluck",
+ "seed": 45,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   210,
+   140,
+   70
+  ],
+  [
+   90,
+   160,
+   200
+  ],
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   150,
+   70,
+   40
+  ]
+ ],
+ "ball": [
+  255,
+  235,
+  200
+ ],
+ "bg_top": [
+  20,
+  14,
+  8
+ ],
+ "bg_bot": [
+  55,
+  35,
+  20
+ ],
+ "snow": false,
+ "youtube": {
+  "geplant_berlin": "2026-12-16 12:00",
+  "titel": "Your grandparents know this song by heart 🪕",
+  "beschreibung": "A 175-year-old American classic, played only by bounces. Your grandparents know it — do you? Comment the song! 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #folkmusic #music #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/oh-susanna.mp4"
+ }
+}

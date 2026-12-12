@@ -1,0 +1,57 @@
+{
+ "slug": "good-king-wenceslas",
+ "song": "Good King Wenceslas (melody: Tempus adest floridum, Piae Cantiones 1582)",
+ "hook": "A 400-year-old Christmas melody",
+ "sub": "Only real carol fans get this!",
+ "melody": "G4 G4 G4 A4 G4 G4 D4 E4 D4 E4 F#4 G4 G4 G4 G4 G4 A4 G4 G4 D4 E4 D4 E4 F#4 G4 G4 D5 C5 B4 A4 B4 A4 G4 E4 D4 E4 F#4 G4 G4 D4 D4 E4 F#4 G4 G4 A4 D5 C5 B4 A4 G4 C5 G4",
+ "wave": "bell",
+ "seed": 287,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   200,
+   40,
+   50
+  ],
+  [
+   40,
+   140,
+   70
+  ],
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   230,
+   190,
+   90
+  ]
+ ],
+ "ball": [
+  255,
+  245,
+  230
+ ],
+ "bg_top": [
+  25,
+  8,
+  10
+ ],
+ "bg_bot": [
+  60,
+  15,
+  20
+ ],
+ "snow": true,
+ "youtube": {
+  "geplant_berlin": "2026-12-14 17:00",
+  "titel": "Only real carol fans can name this one 🎄",
+  "beschreibung": "A Christmas carol melody first printed in 1582, played only by bounces. Only real carol fans get this one! 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #christmas #christmasmusic #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/good-king-wenceslas.mp4"
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "slug": "brahms-lullaby",
+ "song": "Brahms' Lullaby (Wiegenlied, Op. 49 No. 4, 1868)",
+ "hook": "Every baby on Earth has heard this",
+ "sub": "Can you name it?",
+ "melody": "E4 E4 G4 E4 E4 G4 E4 G4 C5 B4 A4 A4 G4 D4 E4 F4 D4 D4 E4 F4 D4 F4 B4 A4 G4 B4 C5 C4 C4 C5 A4 F4 G4 E4 C4 F4 G4 A4 G4 C4 C4 C5 A4 F4 G4 E4 C4 F4 E4 D4 C4",
+ "wave": "piano",
+ "seed": 279,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   150,
+   190,
+   255
+  ],
+  [
+   255,
+   190,
+   210
+  ],
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   120,
+   110,
+   200
+  ]
+ ],
+ "ball": [
+  255,
+  250,
+  220
+ ],
+ "bg_top": [
+  12,
+  14,
+  40
+ ],
+ "bg_bot": [
+  30,
+  35,
+  80
+ ],
+ "snow": false,
+ "youtube": {
+  "geplant_berlin": "2026-12-15 12:00",
+  "titel": "This song has put millions of babies to sleep 👶",
+  "beschreibung": "Every baby on Earth has heard this melody, played only by bounces. Comment the song before the ball escapes! 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #classicalmusic #brahms #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/brahms-lullaby.mp4"
+ }
+}

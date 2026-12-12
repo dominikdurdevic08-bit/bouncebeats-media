@@ -1,0 +1,57 @@
+{
+ "slug": "auld-lang-syne",
+ "song": "Auld Lang Syne (Scottish traditional, 18th century)",
+ "hook": "The song everyone sings at midnight",
+ "sub": "Name it before the last ring breaks!",
+ "melody": "C4 F4 F4 F4 A4 G4 F4 G4 A4 F4 F4 A4 C5 D5 D5 C5 A4 A4 F4 G4 F4 G4 A4 F4 D4 D4 C4 F4 C4 F4 F4 F4 A4 G4 F4 G4 A4 F4 F4 A4 C5 D5 D5 C5 A4 A4 F4 G4 F4 G4 A4 F4 D4 D4 C4 F4",
+ "wave": "bell",
+ "seed": 106,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   255,
+   200,
+   80
+  ],
+  [
+   200,
+   60,
+   90
+  ],
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   60,
+   40,
+   120
+  ]
+ ],
+ "ball": [
+  255,
+  230,
+  150
+ ],
+ "bg_top": [
+  10,
+  8,
+  30
+ ],
+ "bg_bot": [
+  40,
+  20,
+  60
+ ],
+ "snow": true,
+ "youtube": {
+  "geplant_berlin": "2026-12-14 12:00",
+  "titel": "Everyone sings this at midnight, but almost nobody knows the words 🎆",
+  "beschreibung": "The song the whole world sings at midnight on New Year's Eve, played only by bounces. Name it before the last ring breaks! 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #newyear #music #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/auld-lang-syne.mp4"
+ }
+}
