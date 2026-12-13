@@ -1,0 +1,56 @@
+{
+ "slug": "the-entertainer",
+ "song": "The Entertainer (Scott Joplin, 1902, public domain)",
+ "hook": "A 120-year-old piano rag",
+ "sub": "Only music geniuses get this!",
+ "melody": "D4 D#4 E4 C5 E4 C5 E4 C5 C5 D5 D#5 E5 C5 D5 E5 B4 D5 C5 D4 D#4 E4 C5 E4 C5 E4 C5 A4 G4 F#4 A4 C5 E5 D5 C5 A4 D5 D4 D#4 E4 C5 E4 C5 E4 C5 C5 D5 D#5 E5 C5 D5 E5 B4 D5 C5",
+ "wave": "piano",
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   230,
+   190,
+   90
+  ],
+  [
+   200,
+   60,
+   50
+  ],
+  [
+   250,
+   245,
+   235
+  ],
+  [
+   60,
+   120,
+   90
+  ]
+ ],
+ "ball": [
+  255,
+  240,
+  200
+ ],
+ "bg_top": [
+  20,
+  14,
+  8
+ ],
+ "bg_bot": [
+  55,
+  35,
+  18
+ ],
+ "snow": false,
+ "youtube": {
+  "titel": "Only music geniuses can name this piano rag 🎹",
+  "beschreibung": "A 120-year-old piano rag, played only by bounces. Only music geniuses get it before the last ring breaks! 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #piano #classicalmusic #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/the-entertainer.mp4"
+ },
+ "seed": 56
+}

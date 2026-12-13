@@ -1,0 +1,56 @@
+{
+ "slug": "bridal-chorus",
+ "song": "Bridal Chorus (Wagner, Lohengrin 1850, public domain)",
+ "hook": "Every wedding plays this melody",
+ "sub": "Only real music fans get it!",
+ "melody": "C4 F4 F4 F4 C4 G4 E4 F4 C4 F4 Bb4 Bb4 A4 G4 F4 E4 F4 G4 C4 F4 F4 F4 C4 G4 E4 F4 C4 F4 A4 C5 A4 F4 D4 F4 G4 F4",
+ "wave": "bell",
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   240,
+   190,
+   200
+  ],
+  [
+   230,
+   200,
+   120
+  ],
+  [
+   190,
+   210,
+   240
+  ]
+ ],
+ "ball": [
+  255,
+  250,
+  240
+ ],
+ "bg_top": [
+  30,
+  20,
+  30
+ ],
+ "bg_bot": [
+  70,
+  45,
+  60
+ ],
+ "snow": false,
+ "youtube": {
+  "titel": "Every wedding plays this. Can you name it? 💍",
+  "beschreibung": "The melody played at millions of weddings, written in 1850, played only by bounces. Only real music fans get it before the last ring breaks! 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #wedding #classicalmusic #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/bridal-chorus.mp4"
+ },
+ "seed": 161
+}
