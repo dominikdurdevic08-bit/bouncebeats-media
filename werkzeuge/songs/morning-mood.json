@@ -1,0 +1,56 @@
+{
+ "slug": "morning-mood",
+ "song": "Morning Mood (Grieg, Peer Gynt 1875, public domain)",
+ "hook": "The most peaceful sunrise melody ever",
+ "sub": "Only real music fans name it!",
+ "melody": "G4 E4 D4 C4 D4 E4 G4 E4 D4 C4 D4 E4 D4 E4 G4 E4 G4 A4 E4 A4 G4 E4 D4 C4 G4 E4 D4 C4 D4 E4 G4 E4 D4 C4 D4 E4 D4 E4 G4 E4 G4 A4 E4 A4 G4 E4 D4 C4",
+ "wave": "pluck",
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   255,
+   230,
+   170
+  ],
+  [
+   255,
+   190,
+   120
+  ],
+  [
+   200,
+   230,
+   190
+  ],
+  [
+   170,
+   210,
+   250
+  ]
+ ],
+ "ball": [
+  255,
+  248,
+  225
+ ],
+ "bg_top": [
+  25,
+  35,
+  60
+ ],
+ "bg_bot": [
+  210,
+  140,
+  90
+ ],
+ "snow": false,
+ "youtube": {
+  "titel": "Your brain knows this sunrise melody. Name it? 🌅",
+  "beschreibung": "A 150-year-old melody you have heard in a hundred cartoons, played only by bounces. Only real music fans get it before the last ring breaks! 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #grieg #classicalmusic #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/morning-mood.mp4"
+ },
+ "seed": 15
+}

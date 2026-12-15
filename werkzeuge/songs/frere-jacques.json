@@ -1,0 +1,56 @@
+{
+ "slug": "frere-jacques",
+ "song": "Frère Jacques (French traditional, public domain)",
+ "hook": "Every kid on Earth sang this one",
+ "sub": "Comment it in your language!",
+ "melody": "C4 D4 E4 C4 C4 D4 E4 C4 E4 F4 G4 E4 F4 G4 G4 A4 G4 F4 E4 C4 G4 A4 G4 F4 E4 C4 C4 G3 C4 C4 G3 C4 E4 F4 G4 E4 F4 G4 G4 A4 G4 F4 E4 C4 G3 C4",
+ "wave": "bell",
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   150,
+   200,
+   255
+  ],
+  [
+   255,
+   170,
+   170
+  ],
+  [
+   255,
+   230,
+   140
+  ]
+ ],
+ "ball": [
+  255,
+  255,
+  255
+ ],
+ "bg_top": [
+  15,
+  25,
+  55
+ ],
+ "bg_bot": [
+  45,
+  70,
+  120
+ ],
+ "snow": false,
+ "youtube": {
+  "titel": "Every kid on Earth sang this. What do YOU call it? 🔔",
+  "beschreibung": "A 250-year-old round sung in dozens of languages, played only by bounces. What's it called in your language? Comment it! 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #nurseryrhymes #music #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/frere-jacques.mp4"
+ },
+ "seed": 248
+}
