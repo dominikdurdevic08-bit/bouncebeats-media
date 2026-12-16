@@ -1,0 +1,56 @@
+{
+ "slug": "mary-had-a-little-lamb",
+ "song": "Mary Had a Little Lamb (Lowell Mason melody, 1830s, public domain)",
+ "hook": "This song gives everyone chills",
+ "sub": "Can you name it in 5 notes?",
+ "melody": "E4 D4 C4 D4 E4 E4 E4 D4 D4 D4 E4 G4 G4 E4 D4 C4 D4 E4 E4 E4 E4 D4 D4 E4 D4 C4 E4 D4 C4 D4 E4 E4 E4 D4 D4 D4 E4 G4 G4 E4 D4 C4 D4 E4 E4 E4 E4 D4 D4 E4 D4 C4",
+ "wave": "bell",
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   255,
+   190,
+   220
+  ],
+  [
+   200,
+   170,
+   255
+  ],
+  [
+   255,
+   240,
+   160
+  ]
+ ],
+ "ball": [
+  255,
+  255,
+  255
+ ],
+ "bg_top": [
+  40,
+  20,
+  55
+ ],
+ "bg_bot": [
+  95,
+  55,
+  120
+ ],
+ "snow": false,
+ "youtube": {
+  "titel": "Only true music fans name this in 5 notes 🐑",
+  "beschreibung": "Almost 200 years old and every kid knows it, played only by bounces. Did you get it in 5 notes? Comment the song! 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #music #nurseryrhymes #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/mary-had-a-little-lamb.mp4"
+ },
+ "seed": 173
+}
