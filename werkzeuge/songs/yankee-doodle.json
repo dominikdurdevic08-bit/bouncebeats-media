@@ -1,0 +1,57 @@
+{
+ "slug": "yankee-doodle",
+ "song": "Yankee Doodle (traditional, 18th century)",
+ "hook": "250 years old, and every kid knows it",
+ "sub": "Do you?",
+ "melody": "C4 C4 D4 E4 C4 E4 D4 G3 C4 C4 D4 E4 C4 B3 C4 C4 D4 E4 F4 E4 D4 C4 B3 G3 A3 B3 C4 C4 C4 C4 D4 E4 C4 E4 D4 G3 C4 C4 D4 E4 C4 B3 C4 C4 D4 E4 F4 E4 D4 C4 B3 G3 A3 B3 C4 C4",
+ "wave": "pluck",
+ "seed": 136,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   200,
+   40,
+   50
+  ],
+  [
+   40,
+   80,
+   170
+  ],
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   120,
+   20,
+   30
+  ]
+ ],
+ "ball": [
+  255,
+  245,
+  230
+ ],
+ "bg_top": [
+  8,
+  12,
+  28
+ ],
+ "bg_bot": [
+  25,
+  35,
+  70
+ ],
+ "snow": false,
+ "youtube": {
+  "geplant_berlin": "2026-12-25 13:00",
+  "titel": "Only real music fans get this before the last ring breaks 🥁",
+  "beschreibung": "A tune soldiers whistled 250 years ago, played only by bounces. Only real music fans get it before the last ring breaks! 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #folkmusic #music #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/yankee-doodle.mp4"
+ }
+}
