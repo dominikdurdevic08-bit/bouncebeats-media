@@ -1,0 +1,57 @@
+{
+ "slug": "london-bridge",
+ "song": "London Bridge Is Falling Down (traditional, 18th century)",
+ "hook": "Almost 300 years old, and every kid sang it",
+ "sub": "Can you name it?",
+ "melody": "G4 A4 G4 F4 E4 F4 G4 D4 E4 F4 E4 F4 G4 G4 A4 G4 F4 E4 F4 G4 D4 G4 E4 C4 G4 A4 G4 F4 E4 F4 G4 D4 E4 F4 E4 F4 G4 G4 A4 G4 F4 E4 F4 G4 D4 G4 E4 C4",
+ "wave": "bell",
+ "seed": 27,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   90,
+   170,
+   230
+  ],
+  [
+   240,
+   200,
+   80
+  ],
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   40,
+   80,
+   140
+  ]
+ ],
+ "ball": [
+  255,
+  245,
+  230
+ ],
+ "bg_top": [
+  10,
+  14,
+  30
+ ],
+ "bg_bot": [
+  30,
+  45,
+  80
+ ],
+ "snow": false,
+ "youtube": {
+  "geplant_berlin": "2026-12-26 13:30",
+  "titel": "99% know this melody, but can you name it? 🎵",
+  "beschreibung": "Almost 300 years old and every kid sang it, played only by bounces. Did you get it before the last ring breaks? Comment the song! 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #nurseryrhymes #music #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/london-bridge.mp4"
+ }
+}
