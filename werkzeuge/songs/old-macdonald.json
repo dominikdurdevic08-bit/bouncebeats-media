@@ -1,0 +1,57 @@
+{
+ "slug": "old-macdonald",
+ "song": "Old MacDonald Had a Farm (traditional, early 20th century)",
+ "hook": "Every kid on Earth sang this one",
+ "sub": "Name it before the last ring!",
+ "melody": "C4 C4 C4 G3 A3 A3 G3 E4 E4 D4 D4 C4 G3 C4 C4 C4 G3 A3 A3 G3 E4 E4 D4 D4 C4 G3 G3 C4 C4 C4 G3 G3 C4 C4 C4 C4 C4 C4 C4 C4 C4 C4 C4 C4 C4 C4 C4 C4 C4 C4 G3 A3 A3 G3 E4 E4 D4 D4 C4",
+ "wave": "pluck",
+ "seed": 8,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   120,
+   200,
+   90
+  ],
+  [
+   230,
+   70,
+   60
+  ],
+  [
+   255,
+   220,
+   90
+  ],
+  [
+   255,
+   255,
+   255
+  ]
+ ],
+ "ball": [
+  255,
+  240,
+  220
+ ],
+ "bg_top": [
+  12,
+  28,
+  18
+ ],
+ "bg_bot": [
+  40,
+  70,
+  45
+ ],
+ "snow": false,
+ "youtube": {
+  "geplant_berlin": "2026-12-27 14:00",
+  "titel": "Every kid knows this song, but can you name it from bounces? \ud83c\udfb5",
+  "beschreibung": "Every kid on Earth sang this farm song, played only by bounces. Did you get it before the last ring breaks? Comment the song! \ud83d\udc47\n\n#shorts #guessthesong #satisfying #oddlysatisfying #nurseryrhymes #music #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/old-macdonald.mp4"
+ }
+}
