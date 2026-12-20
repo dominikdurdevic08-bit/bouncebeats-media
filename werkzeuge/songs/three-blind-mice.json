@@ -1,0 +1,56 @@
+{
+ "slug": "three-blind-mice",
+ "song": "Three Blind Mice (traditional, 1609)",
+ "hook": "Over 400 years old, and every kid knows it",
+ "sub": "Do you?",
+ "melody": "E4 D4 C4 E4 D4 C4 G4 F4 F4 E4 G4 F4 F4 E4 E4 D4 C4 E4 D4 C4 G4 F4 F4 E4 G4 F4 F4 E4 E4 D4 C4 E4 D4 C4 G4 F4 F4 E4 G4 F4 F4 E4 E4 D4 C4 E4 D4 C4",
+ "wave": "piano",
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   140,
+   230,
+   200
+  ],
+  [
+   120,
+   180,
+   255
+  ],
+  [
+   255,
+   210,
+   150
+  ]
+ ],
+ "ball": [
+  255,
+  255,
+  255
+ ],
+ "bg_top": [
+  10,
+  35,
+  50
+ ],
+ "bg_bot": [
+  30,
+  90,
+  110
+ ],
+ "snow": false,
+ "youtube": {
+  "titel": "99% know this melody, but can you name it before the last ring breaks? \ud83d\udc2d",
+  "beschreibung": "Over 400 years old and every kid sang it, played only by bounces. Did you get it before the last ring breaks? Comment the song! \ud83d\udc47\n\n#shorts #guessthesong #satisfying #oddlysatisfying #nurseryrhymes #music #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/three-blind-mice.mp4"
+ },
+ "seed": 40
+}
