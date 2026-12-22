@@ -1,0 +1,56 @@
+{
+ "slug": "twinkle-twinkle",
+ "song": "Twinkle Twinkle Little Star (trad., Melodie um 1761)",
+ "hook": "You learned this before you could read",
+ "sub": "Name it before the last ring",
+ "melody": "C4 C4 G4 G4 A4 A4 G4 F4 F4 E4 E4 D4 D4 C4 G4 G4 F4 F4 E4 E4 D4 G4 G4 F4 F4 E4 E4 D4 C4 C4 G4 G4 A4 A4 G4 F4 F4 E4 E4 D4 D4 C4 D4 D4 C4",
+ "wave": "piano",
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   140,
+   230,
+   200
+  ],
+  [
+   120,
+   180,
+   255
+  ],
+  [
+   255,
+   210,
+   150
+  ]
+ ],
+ "ball": [
+  255,
+  255,
+  255
+ ],
+ "bg_top": [
+  8,
+  10,
+  40
+ ],
+ "bg_bot": [
+  40,
+  30,
+  90
+ ],
+ "snow": false,
+ "youtube": {
+  "titel": "You learned this before you could read ⭐ Can you name it?",
+  "beschreibung": "A 260-year-old tune, played only by bounces. Did you get it before the last ring breaks? Comment the song! 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #nurseryrhymes #music #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/twinkle-twinkle.mp4"
+ },
+ "seed": 66
+}
