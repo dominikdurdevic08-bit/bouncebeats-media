@@ -1,0 +1,52 @@
+{
+ "slug": "vivaldi-spring",
+ "song": "Spring, 1st movement (A. Vivaldi, 1725; public domain)",
+ "hook": "You've been on hold to this one",
+ "sub": "Can you name the song?",
+ "melody": "E5 G#5 G#5 G#5 F#5 E5 B5 B5 A5 G#5 G#5 G#5 F#5 E5 B5 B5 A5 G#5 A5 B5 A5 G#5 F#5 E5 B5 A5 G#5 A5 B5 C#6 B5 E5 B5 A5 G#5 A5 B5 C#6 B5 E5 C#6 B5 A5 G#5 F#5 E5 F#5 E5",
+ "wave": "pluck",
+ "seed": 46,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   120,
+   230,
+   130
+  ],
+  [
+   255,
+   170,
+   205
+  ],
+  [
+   255,
+   235,
+   120
+  ],
+  [
+   130,
+   215,
+   255
+  ]
+ ],
+ "ball": [
+  255,
+  250,
+  235
+ ],
+ "bg_top": [
+  8,
+  36,
+  30
+ ],
+ "bg_bot": [
+  30,
+  85,
+  60
+ ],
+ "snow": false,
+ "human": true,
+ "chord": "E4 G#4 B4 E5"
+}
