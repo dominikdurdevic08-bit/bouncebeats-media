@@ -64,7 +64,7 @@ python3 bounce_gen.py songs/mein-lied.json x --sim
 | `snow` | Fallender Schnee im Hintergrund an/aus |
 | `youtube` | Nur Info: Titel, Beschreibung und geplante Zeit des Posts in Buffer; wird beim Bauen nicht benutzt |
 
-Optional (sonst Standardwert): `counter` („Rings left: {}“), `escaped` („ESCAPED!“), `end1` („Did you get it?“), `end2` („Comment the song!“), `tail` (Sekunden nach dem Entkommen bis zur Rückblende, 2.6), `maxdur` (Abbruch nach 45 s).
+Optional (sonst Standardwert): `counter` („Rings left: {}“), `escaped` („ESCAPED!“), `end1` („Did you get it?“), `end2` („Comment the song!“), `tail` (Sekunden nach dem Entkommen bis zur Rückblende, 2.6), `maxdur` (Abbruch nach 45 s), `human` (`true` = Töne klingen legato bis zum nächsten Aufprall, Anschlag schwankt leicht), `chord` (Akkord beim Zerplatzen passend zur Tonart, Standard `C4 E4 G4 C5`).
 
 ## Ton: wie aus Aufprallen eine Melodie wird
 

@@ -187,7 +187,11 @@ vid_len = fi / FPS
 
 # --- audio ------------------------------------------------------------------
 sr = 44100
-def tone(f, dur=0.9, vol=0.35):
+HUMAN = cfg.get("human", False)  # legato + leicht schwankender Anschlag
+CHORD = [freq(n) for n in cfg.get("chord", "C4 E4 G4 C5").split()]  # Akkord beim Zerplatzen, passend zur Tonart
+def tone(f, dur=0.9, vol=0.35, hold=None):
+    if hold is not None:
+        dur = hold + 0.3
     t = np.arange(int(sr * dur)) / sr
     env = np.exp(-t * 4.5) * np.minimum(1, t * 400)
     if WAVE == "pluck":
@@ -198,20 +202,30 @@ def tone(f, dur=0.9, vol=0.35):
     else:
         s = (np.sin(2 * np.pi * f * t) + 0.45 * np.sin(2 * np.pi * f * 2.01 * t) * np.exp(-t * 3)
              + 0.2 * np.sin(2 * np.pi * f * 3.0 * t) * np.exp(-t * 6))
+    if hold is not None:  # Ton klingt bis zum naechsten Aufprall, dann weich aus
+        env = np.exp(-t * 1.9) * np.minimum(1, t * 250) * np.clip((dur - t) / 0.3, 0, 1)
     return s * env * vol
 audio = np.zeros(int(sr * (vid_len + 2)))
 def add(i, s):
     seg = s[: max(0, len(audio) - i)]; audio[i:i + len(seg)] += seg
+hrng = random.Random(cfg["seed"] + 1000)
+onsets = [ev[0] for ev in events if ev[1] == "note"]
+ni = 0
 for ev in events:
     i = int(ev[0] * sr)
-    if ev[1] == "note":
+    if ev[1] == "note" and HUMAN:
+        ni += 1
+        gap = (onsets[ni] if ni < len(onsets) else ev[0] + 1.8) - ev[0]
+        i += int(hrng.uniform(0, 0.012) * sr)
+        add(i, tone(ev[2], vol=0.35 * hrng.uniform(0.82, 1.0), hold=min(1.8, max(0.25, gap))))
+    elif ev[1] == "note":
         add(i, tone(ev[2]))
     else:
-        s = sum(tone(f, 1.4, 0.22) for f in (261.63, 329.63, 392.0, 523.25))
+        s = sum(tone(f, 1.4, 0.22) for f in CHORD)
         n = int(sr * 0.3); s[:n] += np.random.default_rng(0).standard_normal(n) * np.exp(-np.arange(n) / sr * 18) * 0.15
         add(i, s)
 if escaped_at:
-    for k, f in enumerate([523.25, 659.25, 783.99, 1046.5]):
+    for k, f in enumerate([2 * f for f in CHORD]):
         add(int((escaped_at + k * 0.09) * sr), tone(f, 1.5, 0.3))
 audio = audio[: int(sr * vid_len)]
 nf = int(sr * XF); audio[-nf:] *= np.linspace(1, 0, nf)
