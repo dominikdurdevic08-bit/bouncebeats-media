@@ -1,0 +1,52 @@
+{
+ "slug": "new-world-largo",
+ "song": "Largo, Symphony No. 9 From the New World (A. Dvorak, 1893; public domain)",
+ "hook": "This melody feels like going home",
+ "sub": "Can you name the piece?",
+ "melody": "F4 Ab4 Ab4 F4 Eb4 Db4 Eb4 F4 Ab4 F4 Eb4 F4 Ab4 Ab4 F4 Eb4 Db4 Eb4 F4 Eb4 Db4 Db4 Bb4 Db5 Db5 C5 Ab4 Bb4 Bb4 Db5 C5 Ab4 Bb4 F4 Ab4 Ab4 F4 Eb4 Db4 Eb4 F4 Ab4 F4 Eb4 F4 Ab4 Ab4 F4 Eb4 Db4 Eb4 F4 Eb4 Db4 Db4",
+ "wave": "piano",
+ "seed": 230,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   255,
+   160,
+   90
+  ],
+  [
+   255,
+   110,
+   120
+  ],
+  [
+   190,
+   120,
+   220
+  ],
+  [
+   255,
+   220,
+   150
+  ]
+ ],
+ "ball": [
+  255,
+  240,
+  215
+ ],
+ "bg_top": [
+  30,
+  14,
+  44
+ ],
+ "bg_bot": [
+  110,
+  50,
+  60
+ ],
+ "snow": false,
+ "human": true,
+ "chord": "Db4 F4 Ab4 Db5"
+}
