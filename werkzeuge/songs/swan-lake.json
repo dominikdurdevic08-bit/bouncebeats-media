@@ -1,0 +1,57 @@
+{
+ "slug": "swan-lake",
+ "song": "Swan Lake, Act II theme (P. I. Tchaikovsky, 1876; public domain)",
+ "hook": "Only music geniuses get this",
+ "sub": "Name it before the last ring!",
+ "melody": "E5 A4 B4 C5 D5 E5 C5 E5 C5 E5 A4 C5 A4 F4 C5 A4 D5 C5 B4 E5 A4 B4 C5 D5 E5 C5 E5 C5 E5 A4 C5 A4 F4 C5 A4 D5 C5 B4 E5 A4 B4 C5 D5 E5 C5 E5 C5 E5 A4 C5 A4 F4 C5 A4",
+ "wave": "bell",
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   235,
+   240,
+   255
+  ],
+  [
+   120,
+   150,
+   255
+  ],
+  [
+   190,
+   130,
+   255
+  ],
+  [
+   90,
+   210,
+   230
+  ]
+ ],
+ "ball": [
+  255,
+  255,
+  255
+ ],
+ "bg_top": [
+  10,
+  14,
+  40
+ ],
+ "bg_bot": [
+  45,
+  40,
+  95
+ ],
+ "snow": false,
+ "youtube": {
+  "geplant_berlin": "2026-12-31 16:00",
+  "titel": "Only music geniuses name this 150-year-old ballet 🦢 Can you?",
+  "beschreibung": "A 150-year-old ballet melody you've definitely heard, played only by bounces. Did you get it before the last ring breaks? Comment the song! 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #classicalmusic #music #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/swan-lake.mp4"
+ },
+ "seed": 187
+}
