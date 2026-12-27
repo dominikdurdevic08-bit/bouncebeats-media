@@ -1,0 +1,52 @@
+{
+ "slug": "minuet-in-g",
+ "song": "Minuet in G (C. Petzold, long credited to J. S. Bach, c. 1725; public domain)",
+ "hook": "Bach didn't write this one",
+ "sub": "Can you name the piece?",
+ "melody": "D5 G4 A4 B4 C5 D5 G4 G4 E5 C5 D5 E5 F#5 G5 G4 G4 C5 D5 C5 B4 A4 B4 C5 B4 A4 G4 F#4 G4 A4 B4 G4 A4 D5 G4 A4 B4 C5 D5 G4 G4 E5 C5 D5 E5 F#5 G5 G4 G4 C5 D5 C5 B4 A4 B4 C5 B4 A4 G4 A4 B4 A4 G4 F#4 G4",
+ "wave": "piano",
+ "seed": 233,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   120,
+   210,
+   170
+  ],
+  [
+   250,
+   214,
+   120
+  ],
+  [
+   245,
+   150,
+   120
+  ],
+  [
+   150,
+   190,
+   255
+  ]
+ ],
+ "ball": [
+  255,
+  250,
+  230
+ ],
+ "bg_top": [
+  10,
+  34,
+  40
+ ],
+ "bg_bot": [
+  30,
+  92,
+  84
+ ],
+ "snow": false,
+ "human": true,
+ "chord": "G4 B4 D5 G5"
+}

@@ -1,0 +1,52 @@
+{
+ "slug": "mozart-40",
+ "song": "Symphony No. 40 in G minor, 1st movement (W. A. Mozart, 1788; public domain)",
+ "hook": "Only music geniuses get this",
+ "sub": "Name it before the last ring",
+ "melody": "Eb5 D5 D5 Eb5 D5 D5 Eb5 D5 D5 Bb5 Bb5 A5 G5 G5 F5 Eb5 Eb5 D5 C5 C5 D5 C5 C5 D5 C5 C5 D5 C5 C5 A5 A5 G5 F#5 F#5 Eb5 D5 D5 C5 Bb4 Bb4 Bb5 A5 A5 C6 F#5 A5 G5",
+ "wave": "pluck",
+ "seed": 123,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   255,
+   90,
+   110
+  ],
+  [
+   255,
+   170,
+   90
+  ],
+  [
+   200,
+   110,
+   255
+  ],
+  [
+   255,
+   225,
+   140
+  ]
+ ],
+ "ball": [
+  255,
+  245,
+  235
+ ],
+ "bg_top": [
+  28,
+  8,
+  30
+ ],
+ "bg_bot": [
+  96,
+  22,
+  54
+ ],
+ "snow": false,
+ "human": true,
+ "chord": "G4 Bb4 D5 G5"
+}
