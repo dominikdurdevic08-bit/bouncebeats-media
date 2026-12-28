@@ -1,0 +1,52 @@
+{
+ "slug": "prelude-in-c",
+ "song": "Prelude in C major, BWV 846 (J. S. Bach, 1722; public domain)",
+ "hook": "Name this in 8 bounces",
+ "sub": "Only piano players get it",
+ "melody": "C4 E4 G4 C5 E5 G4 C5 E5 C4 E4 G4 C5 E5 G4 C5 E5 C4 D4 A4 D5 F5 A4 D5 F5 C4 D4 A4 D5 F5 A4 D5 F5 B3 D4 G4 D5 F5 G4 D5 F5 B3 D4 G4 D5 F5 G4 D5 F5 C4 E4 G4 C5 E5 G4 C5 E5 C4",
+ "wave": "pluck",
+ "seed": 20,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   255,
+   196,
+   90
+  ],
+  [
+   255,
+   130,
+   100
+  ],
+  [
+   120,
+   220,
+   210
+  ],
+  [
+   255,
+   240,
+   190
+  ]
+ ],
+ "ball": [
+  255,
+  252,
+  240
+ ],
+ "bg_top": [
+  36,
+  16,
+  12
+ ],
+ "bg_bot": [
+  120,
+  58,
+  34
+ ],
+ "snow": false,
+ "human": true,
+ "chord": "C4 E4 G4 C5"
+}
