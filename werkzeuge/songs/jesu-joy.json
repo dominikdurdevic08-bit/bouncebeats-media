@@ -1,0 +1,52 @@
+{
+ "slug": "jesu-joy",
+ "song": "Jesu, Joy of Man's Desiring, BWV 147 (J. S. Bach, 1723; public domain)",
+ "hook": "You heard this at a wedding",
+ "sub": "Can you name it?",
+ "melody": "C5 D5 E5 G5 F5 F5 A5 G5 G5 C6 B5 C6 G5 E5 C5 D5 E5 F5 G5 A5 G5 F5 E5 D5 E5 C5 B4 C5 D5 G4 B4 D5 F5 E5 D5 E5 G5 F5 F5 A5 G5 G5 C6 B5 C6 G5 E5 C5 A4 G5 F5 E5 D5 C5 G4 C5 B4 C5",
+ "wave": "bell",
+ "seed": 108,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   255,
+   240,
+   200
+  ],
+  [
+   190,
+   225,
+   255
+  ],
+  [
+   255,
+   190,
+   205
+  ],
+  [
+   150,
+   235,
+   200
+  ]
+ ],
+ "ball": [
+  255,
+  255,
+  255
+ ],
+ "bg_top": [
+  14,
+  22,
+  46
+ ],
+ "bg_bot": [
+  70,
+  92,
+  140
+ ],
+ "snow": false,
+ "human": true,
+ "chord": "C4 E4 G4 C5"
+}

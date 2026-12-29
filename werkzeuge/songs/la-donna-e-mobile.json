@@ -1,0 +1,52 @@
+{
+ "slug": "la-donna-e-mobile",
+ "song": "La donna è mobile, from Rigoletto (G. Verdi, 1851; public domain)",
+ "hook": "Name this opera in 6 bounces",
+ "sub": "Everyone hums it, few know it",
+ "melody": "E5 E5 E5 G5 F5 D5 D5 D5 D5 F5 E5 C5 E5 D5 C5 C5 B4 D5 C5 A4 A4 G4 E5 E5 E5 G5 F5 D5 D5 D5 D5 F5 E5 C5 E5 D5 C5 C5 B4 D5 C5 A4 A4 G4 E5 E5 E5 G5 F5 D5 D5 D5 D5 F5 E5 C5",
+ "wave": "pluck",
+ "seed": 165,
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   255,
+   80,
+   90
+  ],
+  [
+   255,
+   205,
+   90
+  ],
+  [
+   255,
+   150,
+   190
+  ],
+  [
+   255,
+   245,
+   220
+  ]
+ ],
+ "ball": [
+  255,
+  236,
+  170
+ ],
+ "bg_top": [
+  34,
+  4,
+  14
+ ],
+ "bg_bot": [
+  128,
+  18,
+  40
+ ],
+ "snow": false,
+ "human": true,
+ "chord": "C4 E4 G4 C5"
+}
