@@ -1,0 +1,57 @@
+{
+ "slug": "pop-goes-the-weasel",
+ "song": "Pop Goes the Weasel (traditional, 1850s)",
+ "hook": "Every kid waited for the POP",
+ "sub": "Can you name it?",
+ "melody": "C4 C4 D4 D4 E4 G4 E4 C4 G3 C4 C4 D4 D4 E4 C4 G3 C4 C4 D4 D4 E4 G4 E4 C4 A4 D4 F4 E4 C4 C4 C4 D4 D4 E4 G4 E4 C4 G3 C4 C4 D4 D4 E4 C4 G3 C4 C4 D4 D4 E4 G4 E4 C4 A4 D4 F4 E4 C4",
+ "wave": "pluck",
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   255,
+   90,
+   90
+  ],
+  [
+   255,
+   205,
+   70
+  ],
+  [
+   90,
+   200,
+   255
+  ],
+  [
+   255,
+   255,
+   255
+  ]
+ ],
+ "ball": [
+  255,
+  235,
+  120
+ ],
+ "bg_top": [
+  40,
+  14,
+  60
+ ],
+ "bg_bot": [
+  110,
+  40,
+  110
+ ],
+ "snow": false,
+ "youtube": {
+  "titel": "Every kid waited for the POP. Can you name this song? 🎈",
+  "beschreibung": "You turned the crank and waited for it. This tune is over 170 years old, played only by bounces. Did you get it before the last ring breaks? Comment the song! 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #nurseryrhymes #music #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/pop-goes-the-weasel.mp4"
+ },
+ "human": true,
+ "seed": 180
+}

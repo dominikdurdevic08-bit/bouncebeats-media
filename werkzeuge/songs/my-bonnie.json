@@ -1,0 +1,58 @@
+{
+ "slug": "my-bonnie",
+ "song": "My Bonnie Lies over the Ocean (traditional, 1880s)",
+ "hook": "Everyone sang this in school",
+ "sub": "Name it before the last ring!",
+ "melody": "D4 B4 A4 G4 A4 G4 E4 D4 B3 D4 B4 A4 G4 G4 F#4 G4 A4 D4 B4 A4 G4 A4 G4 E4 D4 B3 D4 E4 A4 G4 F#4 E4 F#4 G4 G4 E4 D4 B3 D4 E4 A4 G4 F#4 E4 F#4 G4",
+ "wave": "piano",
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   120,
+   220,
+   255
+  ],
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   70,
+   150,
+   240
+  ],
+  [
+   255,
+   215,
+   130
+  ]
+ ],
+ "ball": [
+  255,
+  245,
+  225
+ ],
+ "bg_top": [
+  6,
+  26,
+  58
+ ],
+ "bg_bot": [
+  18,
+  84,
+  128
+ ],
+ "snow": false,
+ "youtube": {
+  "titel": "Everyone sang this in school. Can you name it? 🌊",
+  "beschreibung": "A Scottish folk song people have been singing since the 1880s, one bounce at a time. Did you get it before the last ring breaks? Comment the song! 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #nurseryrhymes #music #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/my-bonnie.mp4"
+ },
+ "human": true,
+ "chord": "G4 B4 D5 G5",
+ "seed": 131
+}
