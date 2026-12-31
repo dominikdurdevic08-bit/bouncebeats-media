@@ -1,0 +1,58 @@
+{
+ "slug": "itsy-bitsy-spider",
+ "song": "Itsy Bitsy Spider (traditional, public domain)",
+ "hook": "Your hands remember this one",
+ "sub": "Name it before the last ring!",
+ "melody": "G4 C5 C5 C5 D5 E5 E5 E5 D5 C5 D5 E5 C5 E5 E5 F5 G5 G5 F5 E5 F5 G5 E5 C5 C5 D5 E5 E5 D5 C5 D5 E5 C5 G4 G4 C5 C5 C5 D5 E5 E5 E5 D5 C5 D5 E5 C5",
+ "wave": "pluck",
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   190,
+   130,
+   255
+  ],
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   255,
+   120,
+   190
+  ],
+  [
+   140,
+   255,
+   190
+  ]
+ ],
+ "ball": [
+  255,
+  240,
+  190
+ ],
+ "bg_top": [
+  24,
+  10,
+  52
+ ],
+ "bg_bot": [
+  70,
+  30,
+  104
+ ],
+ "snow": false,
+ "youtube": {
+  "titel": "Your hands still remember this one. Can you name it? 🕷️",
+  "beschreibung": "A little finger-play song from the early 1900s, one bounce at a time. Did your hands start moving before the last ring broke? Comment the song! 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #nurseryrhymes #music #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/itsy-bitsy-spider.mp4"
+ },
+ "human": true,
+ "chord": "C4 E4 G4 C5",
+ "seed": 144
+}
