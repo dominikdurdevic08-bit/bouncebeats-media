@@ -1,0 +1,58 @@
+{
+ "slug": "clementine",
+ "song": "Oh My Darling, Clementine (American folk song, 1884)",
+ "hook": "Oh my... you know this one",
+ "sub": "Name it before the last ring!",
+ "melody": "F4 F4 F4 C4 A4 A4 A4 F4 F4 A4 C5 C5 A#4 A4 G4 G4 A4 A#4 A#4 A4 G4 A4 F4 F4 A4 G4 C4 E4 G4 F4 F4 F4 F4 C4 A4 A4 A4 F4 F4 A4 C5 C5 A#4 A4 G4 G4 A4 A#4 A#4 A4 G4 A4 F4 F4 A4 G4 C4 E4 G4 F4",
+ "wave": "pluck",
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   255,
+   190,
+   90
+  ],
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   255,
+   120,
+   90
+  ],
+  [
+   150,
+   230,
+   255
+  ]
+ ],
+ "ball": [
+  255,
+  244,
+  214
+ ],
+ "bg_top": [
+  48,
+  20,
+  10
+ ],
+ "bg_bot": [
+  120,
+  60,
+  26
+ ],
+ "snow": false,
+ "youtube": {
+  "titel": "This 1884 song is about a lost love. Can you name it? ⛏️",
+  "beschreibung": "An American gold rush song from 1884, played one bounce at a time. Did you get it before the last ring broke? Comment the song! 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #folksong #music #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/clementine.mp4"
+ },
+ "human": true,
+ "chord": "F4 A4 C5 F5",
+ "seed": 89
+}
