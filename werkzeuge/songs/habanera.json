@@ -1,0 +1,58 @@
+{
+ "slug": "habanera",
+ "song": "Habanera from Carmen (Bizet, 1875)",
+ "hook": "Opera... but you know it",
+ "sub": "Name it before the last ring!",
+ "melody": "D5 C#5 C5 C5 C5 B4 A#4 A4 A4 A4 G#4 G4 F4 G4 F4 E4 F4 G4 F4 E4 D5 C#5 C5 C5 C5 B4 A#4 A4 A4 A4 G4 F4 E4 F4 E4 D4 E4 F4 E4 D4",
+ "wave": "pluck",
+ "rings": 11,
+ "step": 36,
+ "gap": 52,
+ "palette": [
+  [
+   255,
+   60,
+   90
+  ],
+  [
+   255,
+   200,
+   90
+  ],
+  [
+   255,
+   255,
+   255
+  ],
+  [
+   200,
+   40,
+   120
+  ]
+ ],
+ "ball": [
+  255,
+  244,
+  214
+ ],
+ "bg_top": [
+  40,
+  4,
+  16
+ ],
+ "bg_bot": [
+  110,
+  14,
+  40
+ ],
+ "snow": false,
+ "youtube": {
+  "titel": "You know this one from ads. Can you name it? 🌹",
+  "beschreibung": "A melody from an 1875 opera that keeps showing up in films and ads, played one bounce at a time. Did you get it before the last ring broke? Comment the title! 👇\n\n#shorts #guessthesong #satisfying #oddlysatisfying #opera #classicalmusic #bouncebeats",
+  "kategorie": "Music (10)",
+  "datei_im_repo": "en/habanera.mp4"
+ },
+ "human": true,
+ "chord": "D4 F4 A4 D5",
+ "seed": 275
+}
